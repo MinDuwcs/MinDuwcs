@@ -2,7 +2,7 @@ name: generate animation
 
 on:
   schedule:
-    - cron: "0 */24 * * *" # Chạy mỗi 24 giờ
+    - cron: "0 * * * *" # Chạy mỗi giờ
   workflow_dispatch:
   push:
     branches:
